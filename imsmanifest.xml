@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" identifier="CCAC_INTEGRITY_2004_CLAY_V7" version="7.0">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>2004 4th Edition</schemaversion>
+  </metadata>
+  <organizations default="CCAC_ORG">
+    <organization identifier="CCAC_ORG">
+      <title>廉潔自持｜情境互動課程</title>
+      <item identifier="CCAC_ITEM" identifierref="CCAC_SCO">
+        <title>廉潔自持：法例、案例及自動評分測驗</title>
+        <imsss:sequencing>
+          <imsss:objectives>
+            <imsss:primaryObjective objectiveID="CCAC_FINAL" satisfiedByMeasure="true">
+              <imsss:minNormalizedMeasure>0.5</imsss:minNormalizedMeasure>
+            </imsss:primaryObjective>
+          </imsss:objectives>
+        </imsss:sequencing>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="CCAC_SCO" type="webcontent" adlcp:scormType="sco" href="index.html">
+      <file href="assets/audio-v5/bribe-0.m4a" />
+      <file href="assets/audio-v5/bribe-1.m4a" />
+      <file href="assets/audio-v5/bribe-2.m4a" />
+      <file href="assets/audio-v5/bribe-3.m4a" />
+      <file href="assets/audio-v5/declaration-0.m4a" />
+      <file href="assets/audio-v5/declaration-1.m4a" />
+      <file href="assets/audio-v5/declaration-2.m4a" />
+      <file href="assets/audio-v5/declaration-3.m4a" />
+      <file href="assets/audio-v5/director-0.m4a" />
+      <file href="assets/audio-v5/director-1.m4a" />
+      <file href="assets/audio-v5/director-2.m4a" />
+      <file href="assets/audio-v5/director-3.m4a" />
+      <file href="assets/audio-v5/giver-0.m4a" />
+      <file href="assets/audio-v5/giver-1.m4a" />
+      <file href="assets/audio-v5/giver-2.m4a" />
+      <file href="assets/audio-v5/giver-3.m4a" />
+      <file href="assets/audio-v5/liability-0.m4a" />
+      <file href="assets/audio-v5/liability-1.m4a" />
+      <file href="assets/audio-v5/liability-2.m4a" />
+      <file href="assets/audio-v5/liability-3.m4a" />
+      <file href="assets/audio-v5/punch-0.m4a" />
+      <file href="assets/audio-v5/punch-1.m4a" />
+      <file href="assets/audio-v5/punch-2.m4a" />
+      <file href="assets/audio-v5/punch-3.m4a" />
+      <file href="assets/audio-v5/recusal-0.m4a" />
+      <file href="assets/audio-v5/recusal-1.m4a" />
+      <file href="assets/audio-v5/recusal-2.m4a" />
+      <file href="assets/audio-v5/recusal-3.m4a" />
+      <file href="assets/audio-v5/report-0.m4a" />
+      <file href="assets/audio-v5/report-1.m4a" />
+      <file href="assets/audio-v5/report-2.m4a" />
+      <file href="assets/audio-v5/report-3.m4a" />
+      <file href="assets/audio-v5/scrap-0.m4a" />
+      <file href="assets/audio-v5/scrap-1.m4a" />
+      <file href="assets/audio-v5/scrap-2.m4a" />
+      <file href="assets/audio-v5/scrap-3.m4a" />
+      <file href="assets/audio-v5/shan-0.m4a" />
+      <file href="assets/audio-v5/shan-1.m4a" />
+      <file href="assets/audio-v5/shan-2.m4a" />
+      <file href="assets/audio-v5/shan-3.m4a" />
+      <file href="assets/clay/bribery.png" />
+      <file href="assets/clay/declaration.png" />
+      <file href="assets/clay/director.png" />
+      <file href="assets/clay/punch.png" />
+      <file href="assets/clay/recusal.png" />
+      <file href="assets/clay/report.png" />
+      <file href="assets/clay/scrap.png" />
+      <file href="assets/clay/shan.png" />
+      <file href="assets/resource_sharing.mp4" />
+      <file href="assets/voice-options/voice-A.m4a" />
+      <file href="assets/voice-options/voice-B.m4a" />
+      <file href="assets/voice-options/voice-C.m4a" />
+      <file href="css/clay-v2.css" />
+      <file href="css/style.css" />
+      <file href="index.html" />
+      <file href="js/app-v2.js" />
+      <file href="js/data-v2.js" />
+      <file href="js/runtime-v2.js" />
+    </resource>
+  </resources>
+</manifest>
