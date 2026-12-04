@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<manifest xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" identifier="CCAC_INTEGRITY_2004_CLAY_V7" version="7.0">
+<manifest xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" identifier="CCAC_INTEGRITY_2004_CLAY_V8" version="8.0">
   <metadata>
     <schema>ADL SCORM</schema>
     <schemaversion>2004 4th Edition</schemaversion>
@@ -74,6 +74,7 @@
       <file href="assets/voice-options/voice-B.m4a" />
       <file href="assets/voice-options/voice-C.m4a" />
       <file href="css/clay-v2.css" />
+      <file href="css/responsive-v8.css" />
       <file href="css/style.css" />
       <file href="index.html" />
       <file href="js/app-v2.js" />

@@ -1,6 +1,6 @@
 /* SCORM 2004, with isolated browser preview storage. */
 const LMS=(()=>{
- let api=null,ready=false,closed=false,interactionIndex=0;let failure='';const storageKey='ccac-integrity-clay-v2';
+ let api=null,ready=false,closed=false,interactionIndex=0;let failure='';const storageKey='ccac-integrity-clay-v2'+(typeof location!=='undefined'&&typeof URLSearchParams!=='undefined'&&new URLSearchParams(location.search).get('preview')==='layout'?'-layout-check':'');
  try{let w=window;for(let n=0;n<30;n++){if(w.API_1484_11){api=w.API_1484_11;break}if(w.parent===w)break;w=w.parent}if(!api&&window.opener)api=window.opener.API_1484_11}catch(e){failure='無法讀取 LMS 連線'}
  function read(k){try{return ready?api.GetValue(k):''}catch(e){failure='讀取 LMS 失敗';return''}}
  function write(k,v){try{const ok=String(api.SetValue(k,String(v)))==='true';if(!ok)failure='LMS 未接受部分記錄';return ok}catch(e){failure='寫入 LMS 失敗';return false}}
